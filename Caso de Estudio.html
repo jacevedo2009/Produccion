@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego de Roles: Reclutamiento y Selección de Personal</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0fdf4; /* Verde muy claro */
+            color: #1f2937; /* Gris oscuro para el texto */
+        }
+        .container {
+            max-width: 900px;
+        }
+        .collapsible-header {
+            cursor: pointer;
+        }
+        .collapsible-content {
+            display: none;
+            overflow: hidden;
+        }
+        .collapsible-content.active {
+            display: block;
+        }
+        .section-title {
+            position: relative;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -5px;
+            width: 100%;
+            height: 2px;
+            background-color: #34d399; /* Verde esmeralda */
+        }
+        .nav-link {
+            transition-property: background-color, transform, box-shadow;
+            transition-duration: 300ms;
+        }
+        .nav-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8 md:p-12">
+
+    <!-- Encabezado con la imagen del SENA -->
+    <div class="flex justify-center mb-6">
+        <img src="https://blogger.googleusercontent.com/img/a/AVvXsEg24VKTifKpoDfcQnkxy1fF3QIrAZ63rmJRt9MI0vWhMOxLGZ3eAxWRhsiyoRJWvu_sHk47BCqDcV342XVWVjeLKOhHYQzHPx93KrSRq5ZvOZ35U_3zxeb8_oW7dxritvaoYInf_b1WK2Hp0MuG5z7lFE0n3O0NAgePF1guP2JwiL9yyUjSdu-dpSILhcI=s920" alt="SENA" class="h-33 object-contain">
+    </div>
+
+    <!-- Título principal -->
+    <div class="container mx-auto bg-white rounded-xl shadow-lg p-6 sm:p-10 mb-8">
+        <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-center mb-4 text-gray-800 leading-tight">Juego de Roles</h1>
+        <p class="text-lg sm:text-xl text-center text-gray-600">Reclutamiento y Selección de Personal</p>
+    </div>
+
+    <!-- Menú de navegación (scrollspy) -->
+    <div class="container mx-auto bg-white rounded-xl shadow-lg p-6 mb-8 sticky top-4 z-50">
+        <nav class="flex flex-wrap justify-center gap-2 sm:gap-4">
+            <a href="#objetivo" class="nav-link bg-green-400 text-green-900 font-semibold py-2 px-4 rounded-full">Objetivo</a>
+            <a href="#competencias" class="nav-link bg-green-400 text-green-900 font-semibold py-2 px-4 rounded-full">Competencias</a>
+            <a href="#recursos" class="nav-link bg-green-400 text-green-900 font-semibold py-2 px-4 rounded-full">Recursos</a>
+            <a href="#fases" class="nav-link bg-green-400 text-green-900 font-semibold py-2 px-4 rounded-full">Fases</a>
+            <a href="#evaluacion" class="nav-link bg-green-400 text-green-900 font-semibold py-2 px-4 rounded-full">Evaluación</a>
+            <a href="#recomendaciones" class="nav-link bg-green-400 text-green-900 font-semibold py-2 px-4 rounded-full">Recomendaciones</a>
+            <a href="#bibliografia" class="nav-link bg-green-400 text-green-900 font-semibold py-2 px-4 rounded-full">Bibliografía</a>
+        </nav>
+    </div>
+
+    <!-- Contenido principal -->
+    <main class="container mx-auto space-y-8">
+        <!-- Sección Objetivo -->
+        <section id="objetivo" class="bg-white rounded-xl shadow-lg p-6 sm:p-10">
+            <h2 class="section-title text-3xl font-bold text-gray-700 mb-4 pb-2">🎯 Objetivo</h2>
+            <p class="text-gray-600 leading-relaxed">
+                Desarrollar un video de simulación del proceso de reclutamiento y selección de personal, en el cual los aprendices asuman diferentes roles (reclutador, entrevistador, candidato) y comprendan de manera práctica uno de los procesos estratégicos más relevantes en las organizaciones: la incorporación de talento humano idóneo para el logro de los objetivos empresariales.
+            </p>
+        </section>
+
+        <!-- Sección Competencias -->
+        <section id="competencias" class="bg-white rounded-xl shadow-lg p-6 sm:p-10">
+            <h2 class="section-title text-3xl font-bold text-gray-700 mb-4 pb-2">🌟 Competencias y Habilidades que Fortalece</h2>
+            <ul class="list-disc list-inside space-y-2 text-gray-600 leading-relaxed">
+                <li>Comprensión e interpretación de conceptos laborales y organizacionales.</li>
+                <li>Aplicación de procesos estratégicos de gestión humana.</li>
+                <li>Simulación de entornos laborales y prácticas de trabajo colaborativo.</li>
+                <li>Desarrollo de comunicación asertiva, liderazgo, inteligencia social y expresión corporal.</li>
+                <li>Capacidad de análisis y toma de decisiones en procesos de selección.</li>
+            </ul>
+        </section>
+
+        <!-- Sección Recursos y Tiempo -->
+        <section class="bg-white rounded-xl shadow-lg p-6 sm:p-10">
+            <div id="conduccion" class="mb-6">
+                <h2 class="text-2xl font-bold text-gray-700 mb-2">👨‍🏫 Conducción</h2>
+                <p class="text-gray-600">Instructores asignados.</p>
+            </div>
+            
+            <div id="recursos" class="mb-6">
+                <h2 class="text-2xl font-bold text-gray-700 mb-2">📌 Recursos</h2>
+                <ul class="list-disc list-inside space-y-2 text-gray-600">
+                    <li>Equipo de grabación (celulares, cámaras o aplicaciones de videollamada con grabación).</li>
+                    <li>Computadores con acceso a internet.</li>
+                    <li>Tablero y marcadores.</li>
+                    <li>Hojas tamaño carta y formatos de reclutamiento.</li>
+                    <li>Pruebas psicotécnicas o instrumentos de selección diseñados por los aprendices.</li>
+                </ul>
+            </div>
+            
+            <div id="tiempo" class="mb-6">
+                <h2 class="text-2xl font-bold text-gray-700 mb-2">⏳ Tiempo Requerido</h2>
+                <p class="text-gray-600">
+                    <span class="font-bold">8 horas totales</span>
+                    <ul class="list-disc list-inside ml-4 mt-1">
+                        <li>4 horas: Alistamiento y diseño de instrumentos.</li>
+                        <li>4 horas: Ejecución del juego de rol y grabación del video.</li>
+                    </ul>
+                </p>
+            </div>
+        </section>
+
+        <!-- Sección Fases de la Actividad -->
+        <section id="fases" class="bg-white rounded-xl shadow-lg p-6 sm:p-10">
+            <h2 class="section-title text-3xl font-bold text-gray-700 mb-6 pb-2">🔎 Fases de la Actividad</h2>
+
+            <!-- Fase 1: Presentación -->
+            <div class="collapsible-container mb-6">
+                <div class="collapsible-header flex justify-between items-center bg-green-50 hover:bg-green-100 rounded-lg p-4 transition-colors duration-200">
+                    <h3 class="text-lg font-semibold text-gray-700">1. Presentación de la Actividad</h3>
+                    <span class="text-gray-500 font-bold text-xl">+</span>
+                </div>
+                <div class="collapsible-content p-4 bg-green-50 rounded-b-lg">
+                    <p class="text-gray-600">El instructor introduce la importancia del proceso de selección de personal y explica las reglas, roles y tiempos de la dinámica.</p>
+                </div>
+            </div>
+
+            <!-- Fase 2: Etapa de Alistamiento -->
+            <div class="collapsible-container mb-6">
+                <div class="collapsible-header flex justify-between items-center bg-green-50 hover:bg-green-100 rounded-lg p-4 transition-colors duration-200">
+                    <h3 class="text-lg font-semibold text-gray-700">2. Etapa de Alistamiento (4 horas + trabajo autónomo)</h3>
+                    <span class="text-gray-500 font-bold text-xl">+</span>
+                </div>
+                <div class="collapsible-content p-4 bg-green-50 rounded-b-lg">
+                    <p class="text-gray-600 mb-4">Los aprendices se organizan en equipos-proyecto (empresas simuladas) y preparan los insumos necesarios.</p>
+                    <h4 class="font-bold text-gray-700 mb-2">Requisitos previos:</h4>
+                    <ul class="list-disc list-inside ml-4 text-gray-600">
+                        <li>Análisis de misión, visión y valores de la empresa simulada.</li>
+                        <li>Diseño del organigrama y áreas de trabajo.</li>
+                        <li>Creación de perfiles de cargo.</li>
+                        <li>Estudio de procesos de reclutamiento y selección.</li>
+                        <li>Conocimiento de pruebas psicotécnicas y entrevistas.</li>
+                    </ul>
+                    <h4 class="font-bold text-gray-700 mt-4 mb-2">Actividades a desarrollar:</h4>
+                    <ul class="list-disc list-inside ml-4 text-gray-600">
+                        <li>Recopilación de información: investigación en fuentes confiables (ej. Chiavenato, Gestión del Talento Humano).</li>
+                        <li>Requisición de personal: elaboración de un formato de solicitud de vacante firmado por un jefe ficticio.</li>
+                        <li>Publicación de la vacante: diseño de un aviso con cargo requerido y medios de difusión.</li>
+                        <li>Convocatoria de candidatos: plan para la recepción y preselección de hojas de vida.</li>
+                        <li>Diseño de instrumentos: pruebas psicotécnicas básicas y guías de entrevista.</li>
+                        <li>Análisis del puesto: descripción de funciones y responsabilidades del cargo a cubrir.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Fase 3: Etapa de Ejecución -->
+            <div class="collapsible-container mb-6">
+                <div class="collapsible-header flex justify-between items-center bg-green-50 hover:bg-green-100 rounded-lg p-4 transition-colors duration-200">
+                    <h3 class="text-lg font-semibold text-gray-700">3. Etapa de Ejecución (4 horas)</h3>
+                    <span class="text-gray-500 font-bold text-xl">+</span>
+                </div>
+                <div class="collapsible-content p-4 bg-green-50 rounded-b-lg">
+                    <p class="text-gray-600 mb-4">Cada equipo-proyecto representa una empresa y desarrolla el proceso de selección en un máximo de 20 minutos, asumiendo roles.</p>
+                    <h4 class="font-bold text-gray-700 mb-2">Roles:</h4>
+                    <ul class="list-disc list-inside ml-4 text-gray-600">
+                        <li><span class="font-semibold">Empresa:</span> Psicólogo, gerente, jefe inmediato, reclutador, jefe de talento humano.</li>
+                        <li><span class="font-semibold">Candidatos:</span> Aprendices de otros equipos (traen su hoja de vida ficticia).</li>
+                    </ul>
+                    <h4 class="font-bold text-gray-700 mt-4 mb-2">Pasos del proceso simulado:</h4>
+                    <ul class="list-disc list-inside ml-4 text-gray-600">
+                        <li>Publicación y divulgación de la vacante.</li>
+                        <li>Recepción y preselección de hojas de vida.</li>
+                        <li>Aplicación de pruebas psicotécnicas.</li>
+                        <li>Realización de entrevistas (técnica, psicológica, con jefe inmediato o gerente).</li>
+                        <li>Selección final y argumentación del candidato elegido.</li>
+                        <li>Grabación del proceso para consolidar la evidencia en video.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Fase 4: Cierre y Socialización -->
+            <div class="collapsible-container mb-6">
+                <div class="collapsible-header flex justify-between items-center bg-green-50 hover:bg-green-100 rounded-lg p-4 transition-colors duration-200">
+                    <h3 class="text-lg font-semibold text-gray-700">4. Cierre y Socialización</h3>
+                    <span class="text-gray-500 font-bold text-xl">+</span>
+                </div>
+                <div class="collapsible-content p-4 bg-green-50 rounded-b-lg">
+                    <p class="text-gray-600">Presentación de los videos de cada grupo. Exposición del candidato seleccionado y justificación de la decisión. Espacio de feedback: cada equipo evalúa técnicas e instrumentos de los demás y comparten aprendizajes.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Evaluación -->
+        <section id="evaluacion" class="bg-white rounded-xl shadow-lg p-6 sm:p-10">
+            <h2 class="section-title text-3xl font-bold text-gray-700 mb-4 pb-2">✅ Evaluación</h2>
+            <div class="space-y-4">
+                <div>
+                    <h3 class="font-bold text-gray-700 mb-1">Instructor:</h3>
+                    <p class="text-gray-600">Lista de verificación sobre el desempeño en la simulación y el producto en video.</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-gray-700 mb-1">Aprendiz:</h3>
+                    <p class="text-gray-600">Reflexión individual en ficha memográfica (máx. 10 min) respondiendo:</p>
+                    <ol class="list-decimal list-inside ml-4 mt-2 text-gray-600">
+                        <li>¿Qué actividad le llamó más la atención?</li>
+                        <li>¿Qué aprendizaje le dejó esta simulación?</li>
+                        <li>¿Qué equipo se destacó y por qué?</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Recomendaciones -->
+        <section id="recomendaciones" class="bg-white rounded-xl shadow-lg p-6 sm:p-10">
+            <h2 class="section-title text-3xl font-bold text-gray-700 mb-4 pb-2">💡 Recomendaciones</h2>
+            <ul class="list-disc list-inside space-y-2 text-gray-600">
+                <li>Organizar previamente los equipos-proyecto.</li>
+                <li>Realizar la estrategia en dos sesiones, con al menos una semana de diferencia.</li>
+                <li>Usar diferentes espacios para simular entrevistas y pruebas.</li>
+                <li>Motivar a los aprendices a vestirse de manera formal para dar mayor realismo.</li>
+                <li>Fomentar la creatividad en los medios de divulgación de las vacantes.</li>
+            </ul>
+        </section>
+
+        <!-- Sección Bibliografía -->
+        <section id="bibliografia" class="bg-white rounded-xl shadow-lg p-6 sm:p-10">
+            <h2 class="section-title text-3xl font-bold text-gray-700 mb-4 pb-2">📚 Bibliografía Sugerida</h2>
+            <ul class="list-disc list-inside space-y-2 text-gray-600">
+                <li>Chiavenato, I. (2007). Administración de Recursos Humanos (8a ed.). McGraw-Hill Interamericana.</li>
+                <li>SENA – Biblioteca Virtual. Base de datos de gestión humana.</li>
+                <li>Acevedo Roldán, J. (2017). Reclutamiento y Selección. Bogotá, Colombia.</li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- Pie de página con el nombre de la universidad -->
+    <footer class="mt-8 text-center text-gray-500 text-sm">
+        <p>&copy; MSc Jhon Alexander Acevedo Roldán</p>
+        <p>&copy;2025 Centro de Gestión Industria SENA. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        // JavaScript para la funcionalidad de colapsar/expandir secciones
+        document.addEventListener('DOMContentLoaded', () => {
+            const collapsibleContainers = document.querySelectorAll('.collapsible-container');
+
+            collapsibleContainers.forEach(container => {
+                const header = container.querySelector('.collapsible-header');
+                const content = container.querySelector('.collapsible-content');
+                const toggleIcon = header.querySelector('span');
+
+                header.addEventListener('click', () => {
+                    const isExpanded = content.classList.contains('active');
+                    
+                    if (isExpanded) {
+                        content.classList.remove('active');
+                        toggleIcon.textContent = '+';
+                    } else {
+                        // Collapse all other active sections
+                        document.querySelectorAll('.collapsible-content.active').forEach(activeContent => {
+                            activeContent.classList.remove('active');
+                            activeContent.previousElementSibling.querySelector('span').textContent = '+';
+                        });
+
+                        // Expand the clicked section
+                        content.classList.add('active');
+                        toggleIcon.textContent = '-';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
